@@ -1,0 +1,1 @@
+merging is used to combine the both branch changes 
