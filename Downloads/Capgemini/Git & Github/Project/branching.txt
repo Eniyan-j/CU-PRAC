@@ -1,0 +1,1 @@
+branching in git means creating a seperate line of development from the main branch
