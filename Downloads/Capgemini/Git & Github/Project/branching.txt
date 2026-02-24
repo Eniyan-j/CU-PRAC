@@ -1,1 +1,8 @@
-branching in git means creating a seperate line of development from the main branch
+1.git init
+2.git config
+3.make changes
+4.git add
+5.git commit
+6.git remote add origin url
+7.git push origin master/main
+8.git pull origin master/main
