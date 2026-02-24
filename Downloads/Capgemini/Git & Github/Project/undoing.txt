@@ -1,0 +1,3 @@
+checkout is used to create and switch to other branch and also we move to sepcific commit id 
+reset is used to remove commit and to move the files in different location
+revert is used to undo the changes of commit after the specified commit id and save all commit history
