@@ -1,1 +1,8 @@
-branching is used to create a space where we can do our experimental approach and which will not affect the other branches
+first git intit
+2.git config
+3.changes
+4.git add
+5.git commit
+6.local connect to remote
+7.push
+8.pull
