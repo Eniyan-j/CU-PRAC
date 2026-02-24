@@ -1,0 +1,1 @@
+merge is used to combine two branch changes into one branch
